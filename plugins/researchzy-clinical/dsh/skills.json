@@ -1,0 +1,26 @@
+[
+  {
+    "name": "researchzy-case-report",
+    "description": "Write a single-patient case report from a clinician's notes: scan for the patient's identifiers before reading, then a quoted relative timeline, similar cases from logged searches, a consent statement from the record, and a script check. Use for a case report."
+  },
+  {
+    "name": "researchzy-diagnostic-accuracy",
+    "description": "Analyse diagnostic tests and logistic risk models: probe the data for leakage and partial verification, exact 2x2 intervals, AUCs by DeLong or patient bootstrap, paired comparisons, calibration, decision curves, bootstrap optimism, and a text check. Use for test accuracy or risk-model studies."
+  },
+  {
+    "name": "researchzy-protocol",
+    "description": "Draft a clinical study protocol, analysis plan and registry entry from one core record with sourced definitions, check by script that the three agree, and fill the institution's Word form without breaking it. Use when planning a trial or a comparative observational study."
+  },
+  {
+    "name": "researchzy-registry-check",
+    "description": "Check trials against ClinicalTrials.gov: before a study, list the registered trials a logged search finds, whatever their status; for a trial paper, compare its outcomes, time points, enrolment, dates and registration numbers with the saved record, item by item, both texts side by side."
+  },
+  {
+    "name": "researchzy-reporting-checklist",
+    "description": "Fill the reporting checklist a journal requires, from the user's own copy of it: each item gets a page, lines and a quote that a script finds on that page, a reason when it does not apply, or a gap with a suggestion. Use before submitting a manuscript that needs a checklist."
+  },
+  {
+    "name": "researchzy-survival",
+    "description": "Analyse time-to-event data with statsmodels: probe the event codes, times and ids first, then Kaplan-Meier with numbers at risk, medians or not reached, log-rank, Cox with Efron ties, a proportional-hazards test and plot, RMST, competing risks, and a check of the text. Use for survival outcomes."
+  }
+]

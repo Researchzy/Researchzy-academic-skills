@@ -21,9 +21,39 @@ jobs:
 
           ## Install
 
-          Claude Code: `/plugin marketplace add Researchzy/Researchzy-academic-skills`, then `/plugin install <plugin>@researchzy`. Codex: `codex plugin marketplace add Researchzy/Researchzy-academic-skills`, then `codex plugin add <plugin>@researchzy`. One skill in any Agent Skills host: `gh skill install Researchzy/Researchzy-academic-skills <skill>`. The [README](https://github.com/Researchzy/Researchzy-academic-skills#readme) lists the plugins and their skills.
+          Claude Code: `/plugin marketplace add Researchzy/Researchzy-academic-skills`, then `/plugin install <plugin>@researchzy`. Codex: `codex plugin marketplace add Researchzy/Researchzy-academic-skills`, then `codex plugin add <plugin>@researchzy`. DeepSeek Harness: `dsh plugin --profile <profile> add dsh-<plugin>`. One skill in any Agent Skills host: `gh skill install Researchzy/Researchzy-academic-skills <skill>`. The [README](https://github.com/Researchzy/Researchzy-academic-skills#readme) lists the plugins and their skills.
           EOF
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" --verify-tag --title "Researchzy Academic Skills ${GITHUB_REF_NAME#v}" --notes-file notes.md
+
+  # Each plugin directory is also the npm package dsh-<plugin> for DeepSeek Harness. npm trusts this workflow
+  # (trusted publishing), so no token is stored; a version already on npm is skipped, so a rerun is safe.
+  npm:
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - run: npm install -g npm@11
+      - name: Publish dsh-* packages
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          for dir in plugins/*/; do
+            dir="./${dir%/}"
+            test -f "$dir/package.json" || continue
+            name=$(node -p "require('$dir/package.json').name")
+            test "$(node -p "require('$dir/package.json').version")" = "$version" || { echo "$name is not at $version"; exit 1; }
+            if npm view "$name@$version" version >/dev/null 2>&1; then
+              echo "$name@$version is already on npm"
+            else
+              npm publish "$dir" --access public
+            fi
+          done

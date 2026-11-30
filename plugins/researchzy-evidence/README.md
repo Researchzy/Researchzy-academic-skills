@@ -1,6 +1,6 @@
 # Researchzy Evidence plugin
 
-Version 2.3.0. Three skills for evidence synthesis: a systematic review from protocol to PRISMA 2020 flow, risk of bias and certainty of evidence, and meta-analysis. They run on your machine; risk of bias and meta-analysis work on the files you give them, and searching Researchzy's index needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
+Version 2.4.0. Three skills for evidence synthesis: a systematic review from protocol to PRISMA 2020 flow, risk of bias and certainty of evidence, and meta-analysis. They run on your machine; risk of bias and meta-analysis work on the files you give them, and searching Researchzy's index needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -21,3 +21,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and the systematic
 ## Requirements
 
 Python 3.10+ for the bundled scripts. The systematic review and the risk-of-bias checks need only the standard library. The meta-analysis needs numpy and scipy, and matplotlib for its plots; the risk-of-bias plots need matplotlib. PubMed and ClinicalTrials.gov are searched through their public interfaces, which need web access but no key. The third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-evidence` on npm: `dsh plugin --profile web add dsh-researchzy-evidence`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

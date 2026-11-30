@@ -1,6 +1,6 @@
 # Researchzy Clinical plugin
 
-Version 2.3.0. Six skills for clinical research: protocols, trial-registry checks, reporting checklists, survival analysis, diagnostic accuracy and prediction models, and case reports. They run on your machine and work on the files you give them. No checklist, registry field list, form or regulation is built in: each comes from the file or page you supply, recorded with its version, source and date. None of the skills gives clinical advice.
+Version 2.4.0. Six skills for clinical research: protocols, trial-registry checks, reporting checklists, survival analysis, diagnostic accuracy and prediction models, and case reports. They run on your machine and work on the files you give them. No checklist, registry field list, form or regulation is built in: each comes from the file or page you supply, recorded with its version, source and date. None of the skills gives clinical advice.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -42,3 +42,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and the protocol s
 ## Requirements
 
 Python 3.10+ for the bundled scripts. The protocol, registry, checklist and case-report scripts need only the standard library; filling a Word form needs python-docx. The survival and diagnostic-accuracy analyses use numpy, scipy, statsmodels, scikit-learn and matplotlib. A step whose package or tool is missing is reported as not run. The third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-clinical` on npm: `dsh plugin --profile web add dsh-researchzy-clinical`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

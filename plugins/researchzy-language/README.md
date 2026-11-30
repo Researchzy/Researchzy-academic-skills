@@ -1,6 +1,6 @@
 # Researchzy Language plugin
 
-Version 2.3.0. Two skills for the language of a paper: academic translation and language polishing. They run on your machine, use your agent's own model, and work on the files you give them; no account is needed.
+Version 2.4.0. Two skills for the language of a paper: academic translation and language polishing. They run on your machine, use your agent's own model, and work on the files you give them; no account is needed.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -19,3 +19,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and the translatio
 ## Requirements
 
 Python 3.10+ for the bundled scripts, which need only the standard library. A LaTeX redline of the polishing needs `latexdiff` when you want one. The third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-language` on npm: `dsh plugin --profile web add dsh-researchzy-language`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

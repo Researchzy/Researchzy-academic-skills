@@ -1,0 +1,14 @@
+[
+  {
+    "name": "researchzy-meta-analysis",
+    "description": "Pool study results from an extraction table: effect sizes with declared conversions, fixed or random effects (REML, Hartung-Knapp, prediction interval), heterogeneity, forest and funnel plots, sensitivity and subgroup analyses, and a check of the results text. Use for a meta-analysis."
+  },
+  {
+    "name": "researchzy-risk-of-bias",
+    "description": "Assess risk of bias per study, outcome and domain with a tool registered from its official file or page, each judgement backed by a quote checked against the saved full text; draw traffic-light plots; rate GRADE certainty per outcome. Use in a systematic review or meta-analysis."
+  },
+  {
+    "name": "researchzy-systematic-review",
+    "description": "Run a PRISMA 2020 systematic review: coded protocol, logged searches of Researchzy, PubMed, ClinicalTrials.gov and user exports, deduplication, user-calibrated screening with quoted reasons, extraction table, and flow counts from a per-record ledger. Use for a systematic review of one question."
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "name": "dsh-researchzy-evidence",
+  "version": "2.4.0",
+  "description": "Systematic reviews, risk of bias and meta-analysis with your agent: a protocol, logged searches of Researchzy and PubMed, screening with reasons and a PRISMA 2020 flow that adds up, risk-of-bias judgements backed by quotes, and pooled effects with heterogeneity, plots and checked text. Searching the Researchzy index needs the dsh-researchzy plugin and a Researchzy account; risk of bias and meta-analysis work on your own files.",
+  "icon": "./dsh/icon.svg",
+  "type": "module",
+  "main": "./dsh/skills.js",
+  "exports": {
+    ".": "./dsh/skills.js",
+    "./skills": "./dsh/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "!**/__pycache__"
+  ],
+  "license": "Apache-2.0",
+  "author": "Researchzy",
+  "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-evidence#readme",
+  "bugs": "https://github.com/Researchzy/Researchzy-academic-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Researchzy/Researchzy-academic-skills.git",
+    "directory": "plugins/researchzy-evidence"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "academic",
+    "systematic-review",
+    "meta-analysis",
+    "risk-of-bias",
+    "prisma",
+    "evidence-synthesis"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

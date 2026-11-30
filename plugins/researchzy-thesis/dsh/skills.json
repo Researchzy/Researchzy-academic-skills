@@ -1,0 +1,18 @@
+[
+  {
+    "name": "researchzy-defense",
+    "description": "Prepare a thesis defence: quote the thesis's claims, write likely questions with printed-page anchors and answer outlines, check every page, table, number and quote by script, then run a recorded mock defence and list what to revise. Use before a viva or thesis defence."
+  },
+  {
+    "name": "researchzy-thesis-audit",
+    "description": "Audit a whole thesis (LaTeX, Markdown or Word) for mechanical consistency: abbreviations, declared key numbers, table N, figure and table callouts, citations against the list, hypotheses, the two abstracts and the blind copy. Use before a thesis goes to review or defence."
+  },
+  {
+    "name": "researchzy-thesis-build",
+    "description": "Assemble a thesis from the user's published papers and chapters inside the school's own Word template or LaTeX class, record the school's format rules with quotes, and measure the .docx and exported PDF against them by script. Use for a thesis by publication or a format check before submission."
+  },
+  {
+    "name": "researchzy-thesis-proposal",
+    "description": "Write a thesis proposal (开题报告) or doctoral research proposal to the school's own template: record its rules with quotes, let the student choose the question, ground the literature in papers read, tie methods and a timeline to each question, check the draft by script. Use when a proposal is due."
+  }
+]

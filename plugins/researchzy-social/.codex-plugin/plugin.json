@@ -1,6 +1,6 @@
 {
   "name": "researchzy-social",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Social-science methods with your agent: questionnaires with a recorded wording review and a response-quality audit, scale reliability and validity, mediation and moderation with bootstrap intervals, qualitative coding with quotes checked against the transcripts, and text turned into validated variables. No account needed.",
   "author": {
     "name": "Researchzy"

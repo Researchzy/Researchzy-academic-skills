@@ -1,0 +1,10 @@
+[
+  {
+    "name": "researchzy-polish",
+    "description": "Polish the language of a manuscript without changing its content: an agreed edit level, a change log with a reason for each edit, a redline, and a script that checks numbers, citations, protected terms and claim strength sentence by sentence. Use to copy-edit or polish a draft."
+  },
+  {
+    "name": "researchzy-translate",
+    "description": "Translate a manuscript section or a paper's text (.md, .tex, .txt, .docx) between Chinese and English or another pair: glossary agreed first, LaTeX, maths and citations masked, and scripts that check numbers, dates, citations and terms unit by unit. Use for academic translation."
+  }
+]

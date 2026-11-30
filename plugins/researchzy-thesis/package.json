@@ -1,0 +1,52 @@
+{
+  "name": "dsh-researchzy-thesis",
+  "version": "2.4.0",
+  "description": "Degree theses with your agent: a proposal written to your school's own template from real papers, a thesis assembled from your published papers into the school's template and measured against its format rules, a consistency audit of the whole thesis and its blind-review copy, and defence questions with answer outlines checked against the thesis. The proposal's literature search needs the dsh-researchzy plugin and a Researchzy account; the rest works on your own files.",
+  "icon": "./dsh/icon.svg",
+  "type": "module",
+  "main": "./dsh/skills.js",
+  "exports": {
+    ".": "./dsh/skills.js",
+    "./skills": "./dsh/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "!**/__pycache__"
+  ],
+  "license": "Apache-2.0",
+  "author": "Researchzy",
+  "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-thesis#readme",
+  "bugs": "https://github.com/Researchzy/Researchzy-academic-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Researchzy/Researchzy-academic-skills.git",
+    "directory": "plugins/researchzy-thesis"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "academic",
+    "thesis",
+    "dissertation",
+    "thesis-proposal",
+    "thesis-defense",
+    "formatting"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

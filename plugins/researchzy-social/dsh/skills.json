@@ -1,0 +1,22 @@
+[
+  {
+    "name": "researchzy-path-models",
+    "description": "Estimate mediation, moderation and structural paths from the user's data: register the model first, fit every equation on the same rows, bootstrap a·b with a seed, probe inside the observed range, log every re-specification, check the text. Use for indirect effects and interactions."
+  },
+  {
+    "name": "researchzy-psychometrics",
+    "description": "Test multi-item scales on response data: score from a declared item map, alpha with an interval, EFA with seeded parallel analysis, CFA with convergence and Heywood checks, CR, AVE, HTMT, invariance in lavaan, common-method tests, and a check of the text. Use for scale reliability and validity."
+  },
+  {
+    "name": "researchzy-qualitative",
+    "description": "Code interviews, field notes and open answers: record the approach, keep a versioned codebook and a ledger of quotes at their offsets, calibrate the model's coding on the user's blind sample, count participants per theme, and check quotes, speakers and identifiers. Use for qualitative analysis."
+  },
+  {
+    "name": "researchzy-survey",
+    "description": "Design a questionnaire with sourced items, a recorded wording review and exclusion rules dated before fielding; then audit the returned data for inattentive, fast, duplicate and incomplete responses before analysis. Use for survey and questionnaire studies."
+  },
+  {
+    "name": "researchzy-text-as-data",
+    "description": "Turn texts into a research variable and show it is measured well: a versioned codebook, blind rounds scoring the model's labels against the user's, frozen instructions with provenance on every labelled row, dictionary and topic comparisons, corrected class shares. Use for labelling many texts."
+  }
+]

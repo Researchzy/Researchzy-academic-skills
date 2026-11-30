@@ -1,6 +1,6 @@
 # Researchzy Reading plugin
 
-Version 2.3.0. Three skills for reading papers. They run on your machine and work on the PDFs and text you give them; no account is needed.
+Version 2.4.0. Three skills for reading papers. They run on your machine and work on the PDFs and text you give them; no account is needed.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -21,3 +21,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and these skills a
 ## Requirements
 
 Python 3.10+ for the bundled scripts. PDF preparation uses PyMuPDF from `requirements.txt`; scanned PDFs also need OCR support. The downloader needs Node.js 22+ and verifies PDFs with pdfplumber or pypdf. Pinned upstream sources, licenses, and Researchzy's modifications are recorded in the [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-reading` on npm: `dsh plugin --profile web add dsh-researchzy-reading`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

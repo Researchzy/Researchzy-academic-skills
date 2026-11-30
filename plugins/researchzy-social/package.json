@@ -1,0 +1,52 @@
+{
+  "name": "dsh-researchzy-social",
+  "version": "2.4.0",
+  "description": "Social-science methods with your agent: questionnaires with a recorded wording review and a response-quality audit, scale reliability and validity, mediation and moderation with bootstrap intervals, qualitative coding with quotes checked against the transcripts, and text turned into validated variables. No account needed.",
+  "icon": "./dsh/icon.svg",
+  "type": "module",
+  "main": "./dsh/skills.js",
+  "exports": {
+    ".": "./dsh/skills.js",
+    "./skills": "./dsh/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "!**/__pycache__"
+  ],
+  "license": "Apache-2.0",
+  "author": "Researchzy",
+  "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-social#readme",
+  "bugs": "https://github.com/Researchzy/Researchzy-academic-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Researchzy/Researchzy-academic-skills.git",
+    "directory": "plugins/researchzy-social"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "academic",
+    "survey",
+    "psychometrics",
+    "mediation",
+    "qualitative",
+    "text-as-data"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

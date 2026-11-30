@@ -1,6 +1,6 @@
 # Researchzy Manuscript plugin
 
-Version 2.3.0. Thirteen skills for the manuscript and what surrounds it: analysis, causal inference, writing, figures, checks, submission, talks, grants and revision. They run on your machine and work on the files you give them; no account is needed.
+Version 2.4.0. Thirteen skills for the manuscript and what surrounds it: analysis, causal inference, writing, figures, checks, submission, talks, grants and revision. They run on your machine and work on the files you give them; no account is needed.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -41,3 +41,7 @@ The reference check compares references with public registries (Crossref, doi.or
 ## Requirements
 
 Python 3.10+ for the bundled scripts. The optional packages are listed in `requirements.txt`; every script runs without them and says what it could not do. Reading a PDF needs PyMuPDF. Drawing figures needs matplotlib, and the figure checker compares colours when Pillow is installed. Statistical analysis needs scipy, and statsmodels for models. Causal inference needs numpy, pandas and statsmodels; regression discontinuity also needs rdrobust and rddensity (GPL-licensed, installed only with your consent). Slides and LaTeX builds need a TeX distribution with `latexmk`; slides write PowerPoint when python-pptx is installed, and PDF checks use Poppler's `pdfinfo` and `pdffonts` when present. The rebuttal tests need pytest. Pinned upstream sources, licenses, and Researchzy's modifications are recorded in the [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-manuscript` on npm: `dsh plugin --profile web add dsh-researchzy-manuscript`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

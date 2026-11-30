@@ -1,6 +1,6 @@
 # Researchzy Social plugin
 
-Version 2.3.0. Five skills for social-science methods: questionnaires, scale reliability and validity, mediation and moderation, qualitative coding, and text turned into variables. They run on your machine and work on the files you give them. Every cut-off is a convention you choose and record, and every number in your text is checked against the results.
+Version 2.4.0. Five skills for social-science methods: questionnaires, scale reliability and validity, mediation and moderation, qualitative coding, and text turned into variables. They run on your machine and work on the files you give them. Every cut-off is a convention you choose and record, and every number in your text is checked against the results.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -40,3 +40,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and the survey and
 ## Requirements
 
 Python 3.10+ for the bundled scripts. The audit, item screen, qualitative ledger and text ledger need only the standard library. The psychometrics, path-model and topic-model steps use numpy, pandas, scipy, statsmodels and scikit-learn; a confirmatory factor analysis needs semopy or R with lavaan, installed only with your consent, and measurement invariance needs lavaan. On Linux, installing lavaan from CRAN compiles Fortran in its dependencies (gfortran); on Debian or Ubuntu, `apt-get install r-cran-lavaan` installs it ready-built. A step whose package is missing is reported as not run. The third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-social` on npm: `dsh plugin --profile web add dsh-researchzy-social`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

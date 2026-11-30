@@ -17,18 +17,18 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache_2.0-blue.svg"></a>
-  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/Version-2.3.0-4C6BD6.svg"></a>
+  <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/Version-2.4.0-4C6BD6.svg"></a>
   <a href="#-whats-included"><img alt="Skills" src="https://img.shields.io/badge/Skills-41-brightgreen.svg"></a>
   <a href="plugins/researchzy/docs/tools.md"><img alt="MCP tools" src="https://img.shields.io/badge/MCP_tools-9-orange.svg"></a>
   <a href="#-whats-included"><img alt="Papers" src="https://img.shields.io/badge/Papers-250M-8FA8E8.svg"></a>
   <a href="https://agentskills.io/"><img alt="Agent Skills" src="https://img.shields.io/badge/Standard-Agent_Skills-blueviolet.svg"></a>
   <a href="https://github.com/Researchzy/Researchzy-academic-skills/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/Researchzy/Researchzy-academic-skills/actions/workflows/tests.yml/badge.svg"></a>
-  <a href="#-getting-started"><img alt="Works with" src="https://img.shields.io/badge/Works_with-Claude_Code_|_Codex_|_Cursor_|_Gemini_CLI-blue.svg"></a>
+  <a href="#-getting-started"><img alt="Works with" src="https://img.shields.io/badge/Works_with-Claude_Code_|_Codex_|_DeepSeek_Harness_|_Cursor_|_Gemini_CLI-blue.svg"></a>
 </p>
 
 ---
 
-Researchzy Academic Skills is **forty-one agent skills for the whole life of a paper**, from choosing the question to answering the reviewers, in eight plugins: one that searches real papers and needs a Researchzy account, and seven that work on your own files with no account. They follow the open [Agent Skills](https://agentskills.io/) standard, install as plugins in **Claude Code** and **Codex**, and work in any host that supports Agent Skills. These are the same skills that run inside the [Researchzy Agent](https://researchzy.com).
+Researchzy Academic Skills is **forty-one agent skills for the whole life of a paper**, from choosing the question to answering the reviewers, in eight plugins: one that searches real papers and needs a Researchzy account, and seven that work on your own files with no account. They follow the open [Agent Skills](https://agentskills.io/) standard, install as plugins in **Claude Code**, **Codex** and **DeepSeek Harness**, and work in any host that supports Agent Skills. These are the same skills that run inside the [Researchzy Agent](https://researchzy.com).
 
 > ⭐ **If these skills save you an afternoon, please [star the repository](https://github.com/Researchzy/Researchzy-academic-skills).** Stars help other researchers find it and tell us which skills to build next.
 
@@ -72,6 +72,21 @@ codex plugin add researchzy@researchzy              # search and literature revi
 
 Start a new task so Codex loads the skills. Ask in plain words, or start a skill by name, for example `$researchzy-reference-check`.
 
+#### DeepSeek Harness
+
+```sh
+dsh plugin --profile web add dsh-researchzy-reading      # read papers, no account
+dsh plugin --profile web add dsh-researchzy-manuscript   # check and revise a manuscript, no account
+dsh plugin --profile web add dsh-researchzy-evidence     # systematic reviews and meta-analysis
+dsh plugin --profile web add dsh-researchzy-language     # translate and polish, no account
+dsh plugin --profile web add dsh-researchzy-thesis       # a thesis from proposal to defence
+dsh plugin --profile web add dsh-researchzy-social       # surveys, scales, path models, interviews, text; no account
+dsh plugin --profile web add dsh-researchzy-clinical     # protocols, registries, checklists, survival, diagnostics; no account
+dsh plugin --profile web add dsh-researchzy              # search and literature reviews, needs an account
+```
+
+`web` is the profile of the DSH web app; use the profile you run, such as `desktop`. Restart DSH after installing, or install from **Plugins** in DSH instead. `dsh-researchzy` needs DeepSeek Harness 0.2.3-alpha.1 or later, the first release that signs in to MCP servers; the other seven run on 0.2.0 and later. To install from this repository instead of npm, name the plugin's directory, for example `dsh plugin --profile web add github:Researchzy/Researchzy-academic-skills#path:/plugins/researchzy`.
+
 #### Cursor, Gemini CLI, GitHub Copilot, Antigravity and other Agent Skills hosts
 
 ```sh
@@ -95,6 +110,7 @@ Only the `researchzy` plugin needs this. Installing it does not sign you in, and
 |---|---|
 | Claude Code | In a session, run `/mcp`, choose `plugin:researchzy:researchzy` (it shows **Auth: not signed in**), then **Authenticate**. Or, from a terminal: `claude mcp login plugin:researchzy:researchzy` |
 | Codex | From a terminal: `codex mcp login researchzy`, then start a new task |
+| DeepSeek Harness | Open **Plugins**, then **Researchzy**, and select **Connect Researchzy**. Finish signing in on the computer that runs DSH |
 | Claude, VS Code | Add `https://app.researchzy.com/mcp` as a remote MCP server and sign in when the host asks. [Connection setup](docs/connection.md) has the steps |
 
 A browser page on app.researchzy.com opens. Sign in to your Researchzy account, or choose **Create account** there, approve the access the page lists, and go back to your agent.
@@ -102,7 +118,7 @@ A browser page on app.researchzy.com opens. Sign in to your Researchzy account, 
 - **No browser on that machine** (for example over SSH): add `--no-browser` to the login command, open the link it prints on any device, approve, and paste the address your browser ends up on back into the terminal.
 - **Check the connection:** ask *Show my Researchzy profile.*
 - **Disconnect:** **Connected apps** on your Researchzy **Account** page ends the connection at once.
-- **Other hosts:** sign-in works in Claude Code, Codex, Claude and VS Code. To use another host, [open an issue](https://github.com/Researchzy/Researchzy-academic-skills/issues).
+- **Other hosts:** sign-in works in Claude Code, Codex, DeepSeek Harness, Claude and VS Code. To use another host, [open an issue](https://github.com/Researchzy/Researchzy-academic-skills/issues).
 
 ### Requirements
 
@@ -352,7 +368,7 @@ The literature skills report and cite only the records the search returned, and 
 <details>
 <summary><b>Can I install only some of the skills?</b></summary>
 
-Yes. In Claude Code and Codex, install only the plugins you want. Elsewhere, pick skills in `npx skills add`, or name one with `gh skill install Researchzy/Researchzy-academic-skills <skill>`. Add `researchzy` if you want the reading skills to find and fetch papers for you.
+Yes. In Claude Code, Codex and DeepSeek Harness, install only the plugins you want. Elsewhere, pick skills in `npx skills add`, or name one with `gh skill install Researchzy/Researchzy-academic-skills <skill>`. Add `researchzy` if you want the reading skills to find and fetch papers for you.
 </details>
 
 <details>
@@ -407,7 +423,10 @@ python3 -m unittest discover -s plugins/researchzy-clinical/skills/researchzy-su
 python3 -m unittest discover -s plugins/researchzy-clinical/skills/researchzy-diagnostic-accuracy/tests   # numpy, scipy, statsmodels, scikit-learn and matplotlib
 python3 -m unittest discover -s plugins/researchzy-clinical/skills/researchzy-case-report/tests
 node --test plugins/researchzy-reading/skills/researchzy-download/tests/unit/*.test.mjs
+node --test deepseek-harness/*.test.mjs
 ```
+
+Each plugin directory is also a DeepSeek Harness plugin, the npm package `dsh-<plugin>`; [deepseek-harness/build.py](deepseek-harness/build.py) writes its `package.json`, `locale/` and `dsh/` files. After you add, remove or rename a skill, change a skill's description, or set a new version, run `python3 deepseek-harness/build.py`; the tests fail until you do.
 
 ## 📄 License
 

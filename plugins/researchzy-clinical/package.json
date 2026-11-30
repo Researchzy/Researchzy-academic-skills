@@ -1,0 +1,52 @@
+{
+  "name": "dsh-researchzy-clinical",
+  "version": "2.4.0",
+  "description": "Clinical research with your agent: protocols whose registry entry and analysis plan agree, trial records compared with the paper, reporting checklists filled with checked quotes, survival and diagnostic-accuracy analyses with checked text, and case reports screened for patient identifiers. No clinical advice. No account needed.",
+  "icon": "./dsh/icon.svg",
+  "type": "module",
+  "main": "./dsh/skills.js",
+  "exports": {
+    ".": "./dsh/skills.js",
+    "./skills": "./dsh/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "!**/__pycache__"
+  ],
+  "license": "Apache-2.0",
+  "author": "Researchzy",
+  "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-clinical#readme",
+  "bugs": "https://github.com/Researchzy/Researchzy-academic-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Researchzy/Researchzy-academic-skills.git",
+    "directory": "plugins/researchzy-clinical"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "academic",
+    "clinical-trials",
+    "survival-analysis",
+    "diagnostic-accuracy",
+    "reporting-guidelines",
+    "case-report"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

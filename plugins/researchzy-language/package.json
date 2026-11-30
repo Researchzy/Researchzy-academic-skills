@@ -1,0 +1,51 @@
+{
+  "name": "dsh-researchzy-language",
+  "version": "2.4.0",
+  "description": "Academic translation and language polishing with your agent: numbers, citations, LaTeX and terms kept exactly, a glossary, side-by-side output, edits limited to language with a reason for each, and scripts that check nothing in the content changed. No account needed.",
+  "icon": "./dsh/icon.svg",
+  "type": "module",
+  "main": "./dsh/skills.js",
+  "exports": {
+    ".": "./dsh/skills.js",
+    "./skills": "./dsh/skills.js",
+    "./locale/*.json": "./locale/*.json",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dsh",
+    "skills",
+    "locale",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "!**/__pycache__"
+  ],
+  "license": "Apache-2.0",
+  "author": "Researchzy",
+  "homepage": "https://github.com/Researchzy/Researchzy-academic-skills/tree/main/plugins/researchzy-language#readme",
+  "bugs": "https://github.com/Researchzy/Researchzy-academic-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Researchzy/Researchzy-academic-skills.git",
+    "directory": "plugins/researchzy-language"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "academic",
+    "translation",
+    "polishing",
+    "academic-english",
+    "language-editing"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

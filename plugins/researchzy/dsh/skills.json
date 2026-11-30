@@ -1,0 +1,22 @@
+[
+  {
+    "name": "researchzy",
+    "description": "Researchzy, the entry point for research with real papers. Searches about 250 million papers by DOI, arXiv ID, title or keywords, manages the user's library, gets a paper's PDF and full text, adds PDFs, and routes every other research task (literature reviews, systematic reviews and meta-analyses, ideas, citations, journal choice, reading, writing, translation and polishing, figures, statistics and causal inference, slides, grants, submission and revision, theses, surveys, scales, interviews and text as data, clinical protocols, registries, reporting checklists, survival and diagnostic accuracy, case reports) to the Researchzy skill that does it. Use when the user mentions Researchzy, wants to find, save or get papers, or asks for research help without naming a skill."
+  },
+  {
+    "name": "researchzy-citation-finder",
+    "description": "Find citations for manuscript sentences that need one ([Citation needed: …] placeholders, uncited claims): search Researchzy's index, read each candidate against the sentence, keep a checked quote, write BibTeX. Use to fill the citation gaps of a draft."
+  },
+  {
+    "name": "researchzy-find-journal",
+    "description": "Shortlist journals or conferences for a manuscript from evidence: where similar recent papers and its references appeared, recent on-topic papers per venue, Crossref and DOAJ records. Gives bands with reasons, facts to confirm on site and a plan after rejection. Use when choosing where to submit."
+  },
+  {
+    "name": "researchzy-ideas",
+    "description": "Develop research ideas: generate them from a topic, an observation or a review's gaps, sharpen one hypothesis, or evaluate an idea you already have. Checks novelty against real papers with logged searches and recommends only ideas that passed the checks. Use when choosing a research question."
+  },
+  {
+    "name": "researchzy-literature-review",
+    "description": "Write a literature review from real papers: scope the questions, search Researchzy's index with a logged strategy, screen, read the core papers in full, and synthesize by theme with a comparison table, gaps and BibTeX. Use for related work, a survey of a field, or what is known about a topic."
+  }
+]

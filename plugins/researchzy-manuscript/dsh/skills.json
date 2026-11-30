@@ -1,0 +1,54 @@
+[
+  {
+    "name": "researchzy-causal-inference",
+    "description": "Estimate causal effects from panel or cross-section data: probe the design, fix the estimand first, run DiD (staggered, event study), IV, RD, panel FE, synthetic control or weighting with diagnostics, log every specification, check the text. Use for policy evaluations and natural experiments."
+  },
+  {
+    "name": "researchzy-data-availability",
+    "description": "Draft or audit manuscript Data/Code Availability statements, dataset access routes, repository plans, and FAIR metadata. Use for Data Availability statements, data sharing, repository choice and dataset citations; not general data cleaning or statistical analysis."
+  },
+  {
+    "name": "researchzy-figures",
+    "description": "Make publication figures from data: profile the data, choose a chart it can support, draw it with matplotlib at the venue's column width, export PDF and PNG with a record, and check the file's size, fonts and colours. Use for a new figure, or to check a figure file before submission."
+  },
+  {
+    "name": "researchzy-grants",
+    "description": "Draft a grant proposal from the user's project and the call text: record the call's sections, limits, criteria and budget rules with quotes, write the aims first, then plan, timeline, budget and impact, and check them by script. Use for a funding application with a call document."
+  },
+  {
+    "name": "researchzy-latex",
+    "description": "Build a LaTeX paper with its own engine and bibliography tool, turn the log into a short problem list, fix only mechanical problems with a content check, move a paper into a venue kit the user supplies, and pack a source archive that rebuilds. Use when a paper will not compile or before submission."
+  },
+  {
+    "name": "researchzy-paper-review",
+    "description": "Review a manuscript the way its reviewers will: claims against evidence, numbers against tables, novelty against real papers, findings with verified quotes and minimal fixes, two readiness verdicts, no score. Use before submission, or to draft a referee report on someone else's paper."
+  },
+  {
+    "name": "researchzy-rebuttal",
+    "description": "Draft, audit, or revise responses to peer review, revision cover letters, and marked-manuscript or LaTeX revision packages. Use for point-by-point responses to reviewers, revision cover letters, rebuttals and edits to existing response drafts. Not for initial-submission materials or simulated peer review."
+  },
+  {
+    "name": "researchzy-reference-check",
+    "description": "Check the references of a manuscript or .bib file: each one exists, its DOI belongs to it, authors and year are right, and it is not retracted. Optionally check that each cited paper supports the sentence that cites it, with a quote and page. Use before submission or on AI-drafted text."
+  },
+  {
+    "name": "researchzy-slides",
+    "description": "Turn a paper into a talk: a slide plan sized to the time slot with claim titles, the paper's own figures cropped with a record, speaker notes, a check that every number is in the paper, then Beamer and PDF (PPTX too when possible). Use for a conference talk, seminar or journal club."
+  },
+  {
+    "name": "researchzy-statistics",
+    "description": "Analyse the user's data: plan, probe the design (pairs, repeats, clusters, replicates), choose the method from it, run a kept script that records estimates, intervals and effect sizes, correct by family, and check the text against the results. Also sample size and power."
+  },
+  {
+    "name": "researchzy-stats-review",
+    "description": "Audit or improve manuscript statistical reporting, including experimental units, replication, uncertainty, tests, and figure statistics. Use for statistics reviews, Statistical analysis sections, figure-legend statistics and reviewer concerns; compute new analyses only when requested with data."
+  },
+  {
+    "name": "researchzy-submission",
+    "description": "Prepare a submission package for a finished manuscript: cover letter, title page, highlights, declarations and reviewer table drafted from the authors' facts, then scripted checks against the venue's guidelines, across documents, and for double-blind anonymity. Use before submitting."
+  },
+  {
+    "name": "researchzy-writing",
+    "description": "Plan, draft or revise an empirical research paper (IMRaD) from the author's own results: claim ledger, gap report, outline with word budget, evidence-first drafting, scripted checks of numbers, placeholders and citation keys. Use to write a manuscript or polish a draft without changing its meaning."
+  }
+]

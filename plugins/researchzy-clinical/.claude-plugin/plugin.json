@@ -1,6 +1,6 @@
 {
   "name": "researchzy-clinical",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Clinical research with your agent: protocols whose registry entry and analysis plan agree, trial records compared with the paper, reporting checklists filled with checked quotes, survival and diagnostic-accuracy analyses with checked text, and case reports screened for patient identifiers. No clinical advice. No account needed.",
   "author": {
     "name": "Researchzy",

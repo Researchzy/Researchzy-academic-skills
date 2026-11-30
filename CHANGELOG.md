@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.4.0 (2026-11-30)
+
+The eight plugins now also install in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH). The skills themselves are unchanged.
+
+- Each plugin directory is also a DeepSeek Harness plugin, published to npm as `dsh-<plugin>`: for example `dsh plugin --profile web add dsh-researchzy-evidence`. It registers the plugin's skills with DSH from the same files that Claude Code and Codex install, so a skill's scripts and references work as they do there.
+- `dsh-researchzy` connects DSH to your Researchzy account: open **Plugins**, then **Researchzy**, and select **Connect Researchzy**. Every conversation can then use the nine Researchzy tools. It needs DeepSeek Harness 0.2.3-alpha.1 or later, the first release that signs in to MCP servers; the other seven plugins run on 0.2.0 and later.
+- `deepseek-harness/build.py` writes each plugin's `package.json`, `locale/en.json` and `dsh/` files, and the tests check that they are up to date. A release publishes the packages to npm from GitHub Actions through npm trusted publishing.
+
 ## 2.3.0 (2026-11-25)
 
 Fifteen new skills in three new plugins, all optional and working on your own files: `researchzy-thesis` for a degree thesis, `researchzy-social` for social-science methods and `researchzy-clinical` for clinical research. Like the rest, they carry no facts that expire: school templates and format rules, reporting checklists, registry fields, forms and statistical cut-offs come from the files you supply or pages read in the session, with their source and date, and every cut-off is a convention you choose. The scripts read Chinese as well as English.

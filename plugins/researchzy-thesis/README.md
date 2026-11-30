@@ -1,6 +1,6 @@
 # Researchzy Thesis plugin
 
-Version 2.3.0. Four skills for a degree thesis, from the proposal to the defence. They run on your machine and work on the files you give them; the school's template and rules are read from the school's own documents and never built in. The proposal's literature search needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
+Version 2.4.0. Four skills for a degree thesis, from the proposal to the defence. They run on your machine and work on the files you give them; the school's template and rules are read from the school's own documents and never built in. The proposal's literature search needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -40,3 +40,7 @@ Install the [`researchzy`](../researchzy) plugin and sign in, and the proposal's
 ## Requirements
 
 Python 3.10+ for the bundled scripts, which use the standard library. Measuring a PDF needs PyMuPDF; rendering a sample reference list needs pandoc. A check whose tool is missing is reported as not checked. The third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy-thesis` on npm: `dsh plugin --profile web add dsh-researchzy-thesis`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details.

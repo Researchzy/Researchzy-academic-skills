@@ -1,0 +1,5 @@
+- insert:
+    - id: researchzy
+      name: dsh-researchzy
+    - id: researchzy-skills
+      name: dsh-researchzy/skills

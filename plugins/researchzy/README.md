@@ -1,6 +1,6 @@
 # Researchzy plugin
 
-Version 2.3.0. Find and review the literature with real papers. This is the one Researchzy plugin that needs a Researchzy account: it connects your agent to Researchzy through nine MCP tools (`search_papers`, `get_paper`, `list_collections`, `create_collection`, `list_library_papers`, `add_paper_to_library`, `get_paper_files`, `create_pdf_upload` and `get_profile`) and bundles five skills that use them.
+Version 2.4.0. Find and review the literature with real papers. This is the one Researchzy plugin that needs a Researchzy account: it connects your agent to Researchzy through nine MCP tools (`search_papers`, `get_paper`, `list_collections`, `create_collection`, `list_library_papers`, `add_paper_to_library`, `get_paper_files`, `create_pdf_upload` and `get_profile`) and bundles five skills that use them.
 
 | User goal | Skill | Result |
 |---|---|---|
@@ -31,7 +31,7 @@ The scripts of these skills need Python 3.10+. The journal finder's registry loo
 
 ## Connection
 
-The plugin's MCP server is `https://app.researchzy.com/mcp`. Codex signs in with the public OAuth client `paperone-codex` and the callback `http://127.0.0.1:8766/callback` (`.mcp.json`); Claude Code identifies itself with its own client metadata document (`.claude-plugin/plugin.json`). See [connection setup](../../docs/connection.md) for other hosts.
+The plugin's MCP server is `https://app.researchzy.com/mcp`. Codex signs in with the public OAuth client `paperone-codex` and the callback `http://127.0.0.1:8766/callback` (`.mcp.json`); Claude Code identifies itself with its own client metadata document (`.claude-plugin/plugin.json`). DeepSeek Harness signs in with the public OAuth client `researchzy-dsh` and the callback `<DSH web origin>/mcp/oauth/callback/<sha256 of mcp-client/researchzy>` (`dsh/connector.js`). See [connection setup](../../docs/connection.md) for other hosts.
 
 Every tool needs a connected Researchzy account. Search, paper details, library access and `get_profile` need `library.read`; saving papers, creating collections and adding PDFs to library papers need `library.write`; a paper's files (the PDF and its TEI XML) need `pdf.read`. The host requests these scopes and the user approves them. An access token lasts an hour, and the host renews it with a refresh token that is replaced on every use and lasts 90 days, so a connection stays signed in while it is used at least once in 90 days. The user can disconnect an app on the Researchzy Account page, which ends its tokens at once. Never store passwords, cookies, access tokens or signing keys in this package.
 
@@ -44,3 +44,7 @@ Every tool needs a connected Researchzy account. Search, paper details, library 
 5. When the user asks to add a local PDF to a library paper without one, call `create_pdf_upload` and PUT the file to `uploadUrl`.
 
 Example identifiers illustrate input formats and do not guarantee a match.
+
+## DeepSeek Harness
+
+This directory is also the DeepSeek Harness plugin `dsh-researchzy` on npm: `dsh plugin --profile web add dsh-researchzy`, then restart DSH. [Getting Started](../../README.md#deepseek-harness) has the details, including how to connect your Researchzy account.

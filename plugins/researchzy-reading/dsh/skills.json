@@ -1,0 +1,14 @@
+[
+  {
+    "name": "researchzy-deep-read",
+    "description": "Close reading of one paper as a Markdown long-read: how the authors actually got there, which design choices carry the result, the key formulas worked through with concrete numbers, and how far the evidence reaches, including what the paper does not report. Use to understand a paper before building on, presenting, reviewing or citing it. Not a summary, a translation or a peer review."
+  },
+  {
+    "name": "researchzy-download",
+    "description": "Download the lawful full text of identified papers by DOI, exact title or a known PDF URL. Tries the PDF Researchzy holds, then open-access copies (PMC, Unpaywall, openly licensed publisher PDFs, arXiv) and Elsevier, Springer Nature or IEEE full text through the user's own API keys, and records every attempt in a per-paper manifest. Use when the user wants papers' PDFs or full text, or another skill needs a paper Researchzy has no PDF for."
+  },
+  {
+    "name": "researchzy-paper-card",
+    "description": "Build a source-grounded Paper Card (fixed Sections 01-16) for one paper from a PDF, DOI, arXiv ID, publisher page or pasted text, covering the research question, method logic, experiment-to-claim evidence, conclusion boundaries, limitations, critical analysis and testable research ideas. Use when the user asks for a Paper Card or a structured single-paper analysis; for a free-form close reading use researchzy-deep-read."
+  }
+]
