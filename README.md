@@ -74,6 +74,16 @@ Start a new task so Codex loads the skills. Ask in plain words, or start a skill
 
 #### DeepSeek Harness
 
+If you don't have [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) yet, install it together with pnpm, which DSH uses to install plugins. DSH needs Node.js 24.22.3 or later.
+
+```sh
+npm install -g pnpm @deepseek-ai/dsh@alpha
+```
+
+`@alpha` installs the 0.2.3 alpha, the first DSH release that signs in to MCP servers, which `dsh-researchzy` needs. On the `latest` release (0.2.2) the other seven plugins work, and `dsh-researchzy` does not install.
+
+Then install the plugins and start DSH:
+
 ```sh
 dsh plugin --profile web add dsh-researchzy-reading      # read papers, no account
 dsh plugin --profile web add dsh-researchzy-manuscript   # check and revise a manuscript, no account
@@ -83,9 +93,10 @@ dsh plugin --profile web add dsh-researchzy-thesis       # a thesis from proposa
 dsh plugin --profile web add dsh-researchzy-social       # surveys, scales, path models, interviews, text; no account
 dsh plugin --profile web add dsh-researchzy-clinical     # protocols, registries, checklists, survival, diagnostics; no account
 dsh plugin --profile web add dsh-researchzy              # search and literature reviews, needs an account
+dsh web                                                  # opens DSH at http://127.0.0.1:3080
 ```
 
-`web` is the profile of the DSH web app; use the profile you run, such as `desktop`. Restart DSH after installing, or install from **Plugins** in DSH instead. `dsh-researchzy` needs DeepSeek Harness 0.2.3-alpha.1 or later, the first release that signs in to MCP servers; the other seven run on 0.2.0 and later. To install from this repository instead of npm, name the plugin's directory, for example `dsh plugin --profile web add github:Researchzy/Researchzy-academic-skills#path:/plugins/researchzy`.
+`web` is the profile of the DSH web app; use the profile you run, such as `desktop`. If DSH is already running, restart it after installing. You can also install a plugin from **Plugins** in DSH. To install from this repository instead of npm, name the plugin's directory, for example `dsh plugin --profile web add github:Researchzy/Researchzy-academic-skills#path:/plugins/researchzy`.
 
 #### Cursor, Gemini CLI, GitHub Copilot, Antigravity and other Agent Skills hosts
 
