@@ -1,6 +1,6 @@
 # Researchzy Social plugin
 
-Version 2.4.0. Five skills for social-science methods: questionnaires, scale reliability and validity, mediation and moderation, qualitative coding, and text turned into variables. They run on your machine and work on the files you give them. Every cut-off is a convention you choose and record, and every number in your text is checked against the results.
+Version 2.5.0. Five skills for social-science methods: questionnaires, scale reliability and validity, mediation and moderation, qualitative coding, and text turned into variables. They run on your machine and work on the files you give them. Every cut-off is a convention you choose and record, and every number in your text is checked against the results.
 
 | User goal | Skill | Result |
 |---|---|---|

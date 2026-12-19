@@ -152,7 +152,10 @@ class IdeaLedgerTests(unittest.TestCase):
         self.run_cli("search", "i1", "--intent", "mechanism", "--query", "a", "--total", "5")
         self.run_cli("search", "i1", "--intent", "adjacent", "--query", "b", "--total", "0")
         self.run_cli("search", "i1", "--intent", "duplicate", "--query", "c", "--failed", "TIMEOUT")
-        self.assertEqual(self.closest("i1", [{"corpusId": 11, "title": "Interleaved practice in a calculus course"}]),
+        # A saved search_papers or list_library_papers result: the papers are its items.
+        self.assertEqual(self.closest("i1", {"success": True, "items": [
+            {"corpusId": 11, "title": "Interleaved practice in a calculus course"}], "page": 1, "pageSize": 20,
+            "total": 1, "hasMore": False}),
                          {"idea": "i1", "version": 1, "closest_works": 1, "read_in_full_text": 0, "decisive": None,
                           "incomplete": {"Interleaved practice in a calculus course": list(il.COMPARISON)}})
         code, result = self.run_cli("novelty", "i1", "--status", "differentiated")

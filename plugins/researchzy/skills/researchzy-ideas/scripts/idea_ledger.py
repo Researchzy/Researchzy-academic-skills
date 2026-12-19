@@ -343,7 +343,7 @@ def cmd_closest(ledger: dict, args) -> dict:
     idea = get_idea(ledger, args.idea)
     data = read_json(args.file)
     if isinstance(data, dict):
-        data = data.get("works") or data.get("papers") or data.get("results") or [data]
+        data = data.get("works") or data.get("papers") or data.get("results") or data.get("items") or [data]
     known = {work_key(w): w for w in current_closest(idea)}
     if not isinstance(data, list):
         raise SystemExit("closest takes a JSON list of works.")

@@ -138,6 +138,28 @@ class LedgerTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.add(PAPERS, "--search", "s7")
 
+    def test_mcp_paper_lists_and_a_get_paper_result_add_as_returned(self):
+        # Every Researchzy paper tool returns the same flat paper; lists put it under items.
+        listed = {"success": True, "items": [{
+            "paperId": "1d3738ef-cf7d-4b80-b3b1-95c9649bad17", "corpusId": 280010817,
+            "title": "Enhancing Android Malware Detection with Retrieval-Augmented Generation",
+            "authors": ["S. Saraga", "S. AnaghaM.", "Dincy R. Arikkat"], "authorCount": 7, "year": 2025,
+            "hasReadablePdf": True, "readerUrl": "https://app.researchzy.com/read/p/1d3738ef-cf7d-4b80-b3b1-95c9649bad17"}],
+            "page": 1, "pageSize": 20, "total": 1, "hasMore": False}
+        self.assertEqual(self.add(listed, "--library"), {"new": 1, "already_in_ledger": 0, "papers": 1})
+        read = {"success": True, "corpusId": 248775033,
+                "title": "Intermittent Fasting versus Continuous Calorie Restriction: Which Is Better for Weight Loss?",
+                "authors": ["Qing Zhang", "Cai-shun Zhang"], "year": 2022, "doi": "10.3390/nu14091781",
+                "abstractText": "We conducted a systematic review and meta-analysis…", "hasReadablePdf": True,
+                "readerUrl": "https://app.researchzy.com/read/c/248775033",
+                "landingPageUrl": "https://doi.org/10.3390/nu14091781"}
+        self.assertEqual(self.add(read)["new"], 1)
+        papers = json.loads((self.dir / "ledger.json").read_text(encoding="utf-8"))["papers"]
+        self.assertTrue(papers["280010817"]["in_library"])
+        self.assertEqual(papers["280010817"]["authorCount"], 7)
+        self.assertEqual(papers["248775033"]["authors"], ["Qing Zhang", "Cai-shun Zhang"])
+        self.assertTrue(papers["248775033"]["hasAbstract"])
+
     def test_a_paper_outside_the_index_is_kept_apart(self):
         self.add([{"title": "A report with no record", "authors": ["R. Port"], "year": 2020}])
         self.run_cli("decide", "port2020report", "--include")

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.0 (2026-12-19)
+
+The `researchzy` plugin follows the new shape of the Researchzy tool results. The other seven plugins are unchanged apart from the version.
+
+- `search_papers`, `list_library_papers` and `get_paper` return the same flat paper: authors are names, fields without a value are left out, and a paper in your library adds its `paperId`. A full paper (`get_paper`, or `detail: full`) also has `landingPageUrl`, the paper's page on the web, such as its DOI link. The `researchzy` skill, the tool reference and the full-text guides of `researchzy-paper-card` and `researchzy-deep-read` describe this paper.
+- `get_paper_files` returns `pdf`, `grobidTeiXml` and `pmcJatsXml` (PubMed Central's JATS XML of an open-access article), and every file has a `source`: `Researchzy` for Researchzy's own copy, a signed URL with `expiresAt`; `PubMed Central` for a public link with its licence; and, for `pdf` only, `Open access` for the paper's open-access link when neither has the PDF. Researchzy has not checked an `Open access` link, which often points to the publisher's site and may refuse scripts or answer with a web page, so the skills then open its `landingPageUrl` or use `researchzy-download` instead of asking for the link again.
+- `idea_ledger.py closest` reads a saved `search_papers` or `list_library_papers` result as it is returned, with the papers in `items`.
+
 ## 2.4.0 (2026-11-30)
 
 The eight plugins now also install in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH). The skills themselves are unchanged.

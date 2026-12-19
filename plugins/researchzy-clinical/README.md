@@ -1,6 +1,6 @@
 # Researchzy Clinical plugin
 
-Version 2.4.0. Six skills for clinical research: protocols, trial-registry checks, reporting checklists, survival analysis, diagnostic accuracy and prediction models, and case reports. They run on your machine and work on the files you give them. No checklist, registry field list, form or regulation is built in: each comes from the file or page you supply, recorded with its version, source and date. None of the skills gives clinical advice.
+Version 2.5.0. Six skills for clinical research: protocols, trial-registry checks, reporting checklists, survival analysis, diagnostic accuracy and prediction models, and case reports. They run on your machine and work on the files you give them. No checklist, registry field list, form or regulation is built in: each comes from the file or page you supply, recorded with its version, source and date. None of the skills gives clinical advice.
 
 | User goal | Skill | Result |
 |---|---|---|

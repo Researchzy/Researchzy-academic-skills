@@ -1,6 +1,6 @@
 # Researchzy Thesis plugin
 
-Version 2.4.0. Four skills for a degree thesis, from the proposal to the defence. They run on your machine and work on the files you give them; the school's template and rules are read from the school's own documents and never built in. The proposal's literature search needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
+Version 2.5.0. Four skills for a degree thesis, from the proposal to the defence. They run on your machine and work on the files you give them; the school's template and rules are read from the school's own documents and never built in. The proposal's literature search needs the [`researchzy`](../researchzy) plugin and a Researchzy account.
 
 | User goal | Skill | Result |
 |---|---|---|

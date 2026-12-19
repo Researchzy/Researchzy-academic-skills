@@ -32,15 +32,21 @@ to the requesting skill afterward. Do not invoke skills recursively.
    paper to get its current files, including when the earlier hint was
    false. Use `{corpusId: ...}` for a corpus result or `{paperId: ...}` for a
    library result; never both. A library authorization failure must not be
-   bypassed by retrying the same request as a corpus lookup. It returns `pdf`
-   and `grobidTeiXml`, each a signed URL or `null` when Researchzy does not
-   have that file; it never creates one.
-3. Download the PDF, and the TEI XML when it is not `null`, before `expiresAt`
-   into the task workspace.
-   The signed GET request must not include Researchzy Authorization or Cookies.
+   bypassed by retrying the same request as a corpus lookup. It returns `pdf`,
+   `grobidTeiXml` and `pmcJatsXml`, each `null` when there is no such file; it
+   never creates one. Each file's `source` says what it is: `Researchzy`, a
+   signed URL with `expiresAt`; `PubMed Central`, a public link; or, for `pdf`
+   only, `Open access`, an unchecked link, often on the publisher's site, with
+   its `landingPageUrl`.
+3. Download the PDF, and the TEI XML when it is not `null`, into the task
+   workspace, a `Researchzy` link before its `expiresAt`.
+   The GET request must not include Researchzy Authorization or Cookies.
    A URL alone is not a downloaded PDF. Verify the download: check HTTP success
-   and actual PDF content, and compare `sizeBytes` and `fileHashSha256` when returned.
-4. On expiry or HTTP 403, refresh with `get_paper_files` once and retry once.
+   and actual PDF content, and compare `sizeBytes` and `fileHashSha256` or `fileHashMd5` when returned.
+   An `Open access` link may answer with a web page instead of the PDF: then
+   open its `landingPageUrl`, or use `researchzy-download`.
+4. On expiry or HTTP 403 of a `Researchzy` link, refresh with `get_paper_files`
+   once and retry once.
    Report a repeated failure using the actual `code`/`userMessage`. For an
    authorization failure, point to the host's Researchzy connection flow when one
    exists; never request a password, token or Cookie.
